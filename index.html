@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Support Tickets</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="wrap">
+    <aside class="side">
+      <div class="logo">HS</div>
+      <input class="search" type="text" placeholder="Search..." />
+
+      <div class="filters">
+        <button class="f active">All</button>
+        <button class="f">Open</button>
+        <button class="f">Pending</button>
+        <button class="f">Solved</button>
+      </div>
+
+      <div class="list">
+        <div class="item unread">
+          <div class="info">
+            <div class="av">AM</div>
+            <div>
+              <div class="row">
+                <span class="t">Payment failed</span>
+                <span class="time">2h</span>
+              </div>
+              <small class="sub">Atoyebi Micheal • Billing</small>
+            </div>
+          </div>
+          <span class="p critical">Critical</span>
+        </div>
+
+        <div class="item">
+          <div class="info">
+            <div class="av">JS</div>
+            <div>
+              <div class="row">
+                <span class="t">App crashes</span>
+                <span class="time">4h</span>
+              </div>
+              <small class="sub">Jane Smith • Mobile</small>
+            </div>
+          </div>
+          <span class="p high">High</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="top">
+        <span>Tickets</span>
+        <select>
+          <option>Newest</option>
+          <option>Oldest</option>
+        </select>
+      </header>
+
+      <section class="preview">
+        <h2>#HM-2025-0041 • Payment failed</h2>
+        <div class="meta">
+          <span>Atoyebi Micheal</span>
+          <span class="p critical">Critical</span>
+          <span class="s open">Open</span>
+        </div>
+
+        <div class="chat">
+          <div class="msg c">
+            <div class="head">AM • 14:12</div>
+            <p>My card keeps failing. Please help.</p>
+          </div>
+          <div class="msg a">
+            <div class="head">SM • 14:20</div>
+            <p>Can you confirm the last 4 digits of the card?</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>
